@@ -1,0 +1,12 @@
+__pycache__/
+config.py
+.DS_Store
+build/
+dist/
+*.spec
+.env
+/build
+/dist
+Github Pipeline App.app
+icon.icns
+/tests
